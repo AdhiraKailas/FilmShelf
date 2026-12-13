@@ -8,7 +8,8 @@ from movie_api import (
 )
 
 
-#PAGE CONFIGURATION
+# PAGE CONFIGURATION
+
 st.set_page_config(
     page_title="FilmShelf | Malayalam Movie Recommender",
     page_icon="🎬",
@@ -16,17 +17,15 @@ st.set_page_config(
 )
 
 
-#CUSTOM STYLING
+# CUSTOM STYLING
+
 st.markdown("""
 <style>
 
 /* Import Google Fonts */
 @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@1,600&family=Dancing+Script:wght@700&family=Poppins:wght@400;500;600;700&display=swap');
 
-
-
-  # MAIN BACKGROUND
-
+/* MAIN BACKGROUND */
 
 .stApp,
 [data-testid="stAppViewContainer"] {
@@ -34,9 +33,7 @@ st.markdown("""
     font-family: 'Poppins', sans-serif;
 }
 
-
-   # GENERAL TYPOGRAPHY
-
+/* GENERAL TYPOGRAPHY */
 
 .stApp p,
 .stApp label,
@@ -45,10 +42,7 @@ st.markdown("""
     color: #000000 !important;
 }
 
-
-
-   # FILMSHELF LOGO
-
+/* FILMSHELF LOGO */
 
 .filmshelf-title {
     font-family: 'Dancing Script', cursive !important;
@@ -61,10 +55,7 @@ st.markdown("""
     line-height: 1.3;
 }
 
-
-
-   # SUBTITLE
-
+/* SUBTITLE */
 
 .filmshelf-subtitle {
     font-family: 'Poppins', sans-serif !important;
@@ -77,10 +68,7 @@ st.markdown("""
     text-transform: uppercase;
 }
 
-
-
-   # INTRODUCTORY SENTENCE
-
+/* INTRODUCTORY SENTENCE */
 
 .filmshelf-intro {
     font-family: 'Cormorant Garamond', serif !important;
@@ -94,10 +82,7 @@ st.markdown("""
     letter-spacing: 0.5px;
 }
 
-
-
-  # CINEMATIC SECTION HEADINGS
-
+/* CINEMATIC SECTION HEADINGS */
 
 .stApp h2,
 .stApp h3 {
@@ -107,10 +92,7 @@ st.markdown("""
     letter-spacing: 1px;
 }
 
-
-
- # MOVIE TITLES
-
+/* MOVIE TITLES */
 
 .stApp h1 {
     font-family: 'Cinzel', serif !important;
@@ -118,10 +100,7 @@ st.markdown("""
     font-weight: 600 !important;
 }
 
-
-
-   # MOVIE CARDS
-
+/* MOVIE CARDS */
 
 div[data-testid="stVerticalBlockBorderWrapper"] {
     background-color: #FFFFFF;
@@ -131,10 +110,7 @@ div[data-testid="stVerticalBlockBorderWrapper"] {
     box-shadow: 0 4px 12px rgba(41, 70, 91, 0.08);
 }
 
-
-
-  # INPUT BOX
-
+/* INPUT BOX */
 
 .stTextInput input {
     background-color: #FFFFFF;
@@ -149,10 +125,7 @@ div[data-testid="stVerticalBlockBorderWrapper"] {
     font-weight: 500;
 }
 
-
-
-  # BUTTONS
-
+/* BUTTONS */
 
 .stButton button {
     background-color: #29465B;
@@ -171,19 +144,13 @@ div[data-testid="stVerticalBlockBorderWrapper"] {
     border: none;
 }
 
-
-
- # DIVIDERS
-
+/* DIVIDERS */
 
 hr {
     border-color: #B7C9D5;
 }
 
-
-
-  # FOOTER
-
+/* FOOTER */
 
 .stCaption {
     color: #496579 !important;
@@ -194,14 +161,12 @@ hr {
 """, unsafe_allow_html=True)
 
 
-
 # LOAD MOVIE CATALOGUE
 
 movie_catalogue = get_malayalam_movies(total_pages=25)
 
 
-#  APPLICATION HEADER
-
+# APPLICATION HEADER
 
 st.markdown(
     '<div class="filmshelf-title">FilmShelf</div>',
@@ -227,7 +192,6 @@ st.divider()
 
 # MOVIE INPUT
 
-
 st.header("🍿 Find Similar Movies")
 
 movie_name = st.text_input(
@@ -236,9 +200,7 @@ movie_name = st.text_input(
 )
 
 
-
-#  RECOMMENDATION ENGINE
-
+# RECOMMENDATION ENGINE
 
 if st.button("Find Similar Movies", type="primary"):
 
@@ -418,7 +380,6 @@ if st.button("Find Similar Movies", type="primary"):
 
 
 # FOOTER
-
 
 st.divider()
 
